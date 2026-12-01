@@ -17,4 +17,4 @@ Poner un codigo de operacion en el bus bidireccional
 
 ## External hardware
 
-Osciloscopio
+List external hardware used in your project
