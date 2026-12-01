@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-4 operaciones 
+Esta ALU realiza 4 operaciones 
 
 ## How to test
 
-Poner un codigo de operacion en el bus b...
+Poner un codigo de operacion en el bus bidireccional
 
 ## External hardware
 
